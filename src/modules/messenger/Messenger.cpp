@@ -17,6 +17,10 @@ static const char* kRunes[16] = {
     "Hagalaz","Nauthiz","Isa","Jera","Eihwaz","Perthro","Algiz","Sowilo"
 };
 
+// Frame layout: 12-byte nonce | ciphertext (1..kMaxText bytes) | 16-byte tag.
+static const size_t kMaxText = 200;
+static const size_t kOverhead = 12 + 16;
+
 static int hexNibble(char c) {
     if (c >= '0' && c <= '9') return c - '0';
     if (c >= 'a' && c <= 'f') return c - 'a' + 10;
@@ -68,11 +72,11 @@ void MessengerModule::drawLog(Context& ctx) {
 void MessengerModule::sendText(Context& ctx, const String& text) {
     if (!haveKey_ || !ctx.lora) return;
 
-    uint8_t frame[12 + 200 + 16];
+    uint8_t frame[kOverhead + kMaxText];
     uint8_t* nonce = frame;
     esp_fill_random(nonce, 12);
 
-    size_t plen = min((size_t)text.length(), (size_t)200);
+    size_t plen = min((size_t)text.length(), kMaxText);
     uint8_t* ct  = frame + 12;
     uint8_t* tag = frame + 12 + plen;
 
@@ -111,19 +115,23 @@ bool MessengerModule::loop(Context& ctx) {
 
     // Receive & decrypt.
     Lora::RxPacket pkt;
-    if (ctx.lora && ctx.lora->receive(pkt) && pkt.len > 28) {
+    // Size-check before decrypting: the radio delivers up to 255 bytes from
+    // anyone on the channel, and decryption runs before the tag is verified,
+    // so an oversized frame would otherwise overrun `out`.
+    if (ctx.lora && ctx.lora->receive(pkt) &&
+        pkt.len > kOverhead && pkt.len <= kOverhead + kMaxText) {
         const uint8_t* nonce = pkt.data;
-        size_t clen = pkt.len - 12 - 16;
+        size_t clen = pkt.len - kOverhead;
         const uint8_t* ct  = pkt.data + 12;
         const uint8_t* tag = pkt.data + 12 + clen;
 
-        uint8_t out[201];
+        uint8_t out[kMaxText + 1];
         GCM<AES256> gcm;
         gcm.setKey(key_, 32);
         gcm.setIV(nonce, 12);
         gcm.decrypt(out, ct, clen);
         if (gcm.checkTag(tag, 16)) {
-            out[min(clen, (size_t)200)] = 0;
+            out[clen] = 0;
             pushLog(String("< ") + (char*)out);
         } else {
             pushLog("< [bad tag — wrong key?]");
