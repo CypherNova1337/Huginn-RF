@@ -1,4 +1,4 @@
-// LoraSniffer.h — passive raw LoRa packet sniffer. Listens on the configured
+// LoraSniffer.h - passive raw LoRa packet sniffer. Listens on the configured
 // frequency and logs every received packet (hex + RSSI/SNR + GPS) to the SD
 // card. Receive-only; a good first step for reversing LoRa/LoRaWAN/Meshtastic
 // traffic in an authorized setting.

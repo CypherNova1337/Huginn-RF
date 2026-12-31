@@ -1,4 +1,4 @@
-// Input.h — polls the Cardputer's 56-key keyboard and normalizes the keys the
+// Input.h - polls the Cardputer's 56-key keyboard and normalizes the keys the
 // UI cares about into a small event enum, plus raw text entry.
 #pragma once
 #include <Arduino.h>

@@ -1,4 +1,4 @@
-// Messenger.h — point-to-point encrypted text chat over LoRa (AES-256-GCM with
+// Messenger.h - point-to-point encrypted text chat over LoRa (AES-256-GCM with
 // a pre-shared key). Each message frame is: [nonce:12][ciphertext][tag:16].
 // A runic (Elder Futhark) fingerprint of the key is shown so two peers can
 // visually confirm they share the same PSK before trusting the channel.

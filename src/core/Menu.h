@@ -1,4 +1,4 @@
-// Menu.h — two-level menu: categories -> modules. Runs the selected module's
+// Menu.h - two-level menu: categories -> modules. Runs the selected module's
 // enter/loop/exit cycle, and enforces the authorized-use gate for offensive
 // modules before handing them control.
 #pragma once

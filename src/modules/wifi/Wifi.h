@@ -1,4 +1,4 @@
-// Wifi.h — 2.4 GHz WiFi auditing on the ESP32-S3 radio.
+// Wifi.h - 2.4 GHz WiFi auditing on the ESP32-S3 radio.
 //
 // Submenu:
 //   Scan          passive AP scan (SSID/BSSID/channel/RSSI/encryption)

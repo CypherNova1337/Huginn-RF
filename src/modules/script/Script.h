@@ -1,4 +1,4 @@
-// Script.h — a tiny macro engine. Runs .hsc scripts from the SD card so you can
+// Script.h - a tiny macro engine. Runs .hsc scripts from the SD card so you can
 // chain actions without reflashing. Commands (one per line, # = comment):
 //   DELAY <ms>        wait
 //   PRINT <text>      show a line on screen

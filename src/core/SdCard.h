@@ -1,4 +1,4 @@
-// SdCard.h — mounts the microSD over SPI and offers path/rotation helpers.
+// SdCard.h - mounts the microSD over SPI and offers path/rotation helpers.
 #pragma once
 #include <Arduino.h>
 #include <FS.h>

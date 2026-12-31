@@ -1,4 +1,4 @@
-// Module.h — the interface every Huginn-RF feature implements, plus the shared
+// Module.h - the interface every Huginn-RF feature implements, plus the shared
 // Context that gives a module access to device services.
 #pragma once
 #include <Arduino.h>

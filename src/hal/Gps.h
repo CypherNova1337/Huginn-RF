@@ -1,4 +1,4 @@
-// Gps.h — ATGM336H NMEA reader (TinyGPSPlus) with a cached fix.
+// Gps.h - ATGM336H NMEA reader (TinyGPSPlus) with a cached fix.
 #pragma once
 #include <Arduino.h>
 

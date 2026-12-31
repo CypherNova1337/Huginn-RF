@@ -1,4 +1,4 @@
-// Display.h — thin helper over the Cardputer's M5GFX canvas. Modules draw
+// Display.h - thin helper over the Cardputer's M5GFX canvas. Modules draw
 // through this so the look stays consistent (header bar, body, footer hint).
 #pragma once
 #include <Arduino.h>

@@ -1,4 +1,4 @@
-// Ir.h — IR transmitter.
+// Ir.h - IR transmitter.
 //   Browse library   list every .ir file in /huginn/ir (drop a whole Flipper
 //                     library organised by brand), open one, send/blast codes.
 //   Send protocol     "type a code": NEC / NEC-ext / Samsung / Sony-12 /

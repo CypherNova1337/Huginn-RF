@@ -26,7 +26,7 @@ void BleModule::enter(Context& ctx) {
 #ifdef HUGINN_ENABLE_BLE_HID
     view_ = View::Menu;
 #else
-    // Free the 2.4 GHz radio for BLE — WiFi left on badly degrades scanning.
+    // Free the 2.4 GHz radio for BLE - WiFi left on badly degrades scanning.
     WiFi.mode(WIFI_OFF);
     BLEDevice::init("");
     devs_.clear(); scanSel_ = 0; lastScanMs_ = 0;

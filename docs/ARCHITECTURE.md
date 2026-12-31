@@ -22,25 +22,25 @@ input, radios) that modules borrow through a `Context`.
 
 ## Core pieces (`src/core/`)
 
-- **`Module`** — the interface every feature implements. A module gets the
+- **`Module`** - the interface every feature implements. A module gets the
   shared `Context` and runs its own screen loop until the user backs out.
-- **`ModuleRegistry`** — modules self-register at startup (`REGISTER_MODULE`),
+- `ModuleRegistry` - modules self-register at startup (`REGISTER_MODULE`),
   grouped by `Category` (WiFi, Bluetooth, SubGHz, LoRa, IR, RFID, USB, Tools).
-- **`Menu`** — renders categories → modules, routes keys, and hands control to
+- **`Menu`**: renders categories → modules, routes keys, and hands control to
   the selected module's `enter/loop/exit`.
-- **`Config`** — a small **YAML-lite** loader (see below) reading
+- `Config`: a small **YAML-lite** loader (see below) reading
   `/huginn/config.yaml`; exposes typed getters (`getString/getInt/getBool`) and
   loads auxiliary payload-list files on demand.
-- **`SdCard`** — mounts the microSD, path helpers, capture-file rotation.
-- **`Logger`** — timestamped (and GPS-stamped) log to serial + SD.
-- **`Display` / `Input`** — thin wrappers over `M5GFX` and the 56-key keyboard.
+- `SdCard` - mounts the microSD, path helpers, capture-file rotation.
+- **`Logger`**, timestamped (and GPS-stamped) log to serial + SD.
+- **`Display` / `Input`** - thin wrappers over `M5GFX` and the 56-key keyboard.
 
 ## HAL (`src/hal/`)
 
-- **`board.h`** — all pin maps for the ADV + LoRa cap in one place.
-- **`Lora`** — RadioLib SX1262 wrapper: raw LoRa TX/RX, RSSI/SNR, and a
+- **`board.h`**, all pin maps for the ADV + LoRa cap in one place.
+- `Lora` - RadioLib SX1262 wrapper: raw LoRa TX/RX, RSSI/SNR, and a
   promiscuous "listen" used by wardrive + messenger.
-- **`Gps`** — ATGM336H reader (TinyGPSPlus) feeding a cached `Fix`.
+- **`Gps`** - ATGM336H reader (TinyGPSPlus) feeding a cached `Fix`.
 
 ## Modules (`src/modules/`)
 
@@ -71,4 +71,4 @@ goal. See `sd_card/huginn/config.yaml` for the canonical example.
 3. `#include` it from `src/modules/modules.h` so the linker keeps the registrar.
 4. Add any config keys under a `foo:` block in `config.yaml`.
 
-That's it — it appears in the menu automatically.
+That's it - it appears in the menu automatically.

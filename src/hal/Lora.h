@@ -1,4 +1,4 @@
-// Lora.h — RadioLib SX1262 wrapper. Provides LoRa TX/RX used by the messenger,
+// Lora.h - RadioLib SX1262 wrapper. Provides LoRa TX/RX used by the messenger,
 // wardrive listener, and the LoRaWAN join-fuzzer harness.
 #pragma once
 #include <Arduino.h>

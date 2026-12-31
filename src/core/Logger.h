@@ -1,4 +1,4 @@
-// Logger.h — timestamped logging to serial and (optionally) the SD card.
+// Logger.h - timestamped logging to serial and (optionally) the SD card.
 // Every transmit action should be logged so an engagement has an audit trail.
 #pragma once
 #include <Arduino.h>

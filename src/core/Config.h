@@ -1,4 +1,4 @@
-// Config.h — YAML-lite loader. Reads /huginn/config.yaml into a flat map keyed
+// Config.h - YAML-lite loader. Reads /huginn/config.yaml into a flat map keyed
 // by dotted path (e.g. "radio.frequency_mhz"). See docs/ARCHITECTURE.md for the
 // supported subset. Typed getters fall back to a default if the key is absent.
 #pragma once

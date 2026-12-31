@@ -1,13 +1,13 @@
-# Hardware notes — Cardputer ADV + LoRa-1262 cap
+# Hardware notes - Cardputer ADV + LoRa-1262 cap
 
 ## Cardputer ADV
 
 - **MCU:** ESP32-S3 (dual-core Xtensa LX7, native USB-OTG, 2.4 GHz WiFi + BT5/BLE).
-- **Display:** 1.14" TFT (ST7789-class), driven via `M5Cardputer`/`M5GFX`.
-- **Keyboard:** 56-key matrix, read through the `M5Cardputer.Keyboard` API.
-- **IR:** built-in IR **emitter** (TX only — there is no stock IR receiver; a
+- Display: 1.14" TFT (ST7789-class), driven via `M5Cardputer`/`M5GFX`.
+- Keyboard: 56-key matrix, read through the `M5Cardputer.Keyboard` API.
+- **IR:** built-in IR **emitter** (TX only: there is no stock IR receiver; a
   receiver needs an external module on the Grove/GPIO header).
-- **USB-C:** used for flashing, serial console, and USB-HID (BadUSB).
+- USB-C: used for flashing, serial console, and USB-HID (BadUSB).
 - **SD:** microSD slot (SPI). FAT32.
 
 > The ADV is newer than the original Cardputer. If `M5Cardputer.begin()` mis-detects
@@ -35,7 +35,7 @@ Connected over SPI. Fill in the exact pins for your cap revision in
 
 - **Default region:** 915 MHz (US915). Change `radio.region` in `config.yaml`.
 - The SX1262 does **chirp (LoRa) + (G)FSK/OOK**. It can do raw OOK, but it is
-  *not* a drop-in for a CC1101 for arbitrary sub-GHz remote cloning — timing
+  *not* a drop-in for a CC1101 for arbitrary sub-GHz remote cloning, timing
   resolution and filtering differ. For general OOK/ASK capture/replay (garage
   remotes etc.) use the CC1101 variant below.
 
