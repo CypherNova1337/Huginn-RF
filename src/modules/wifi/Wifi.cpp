@@ -189,7 +189,7 @@ bool WifiModule::loopScan(Context& ctx) {
 }
 
 // Per-target action menu: run an attack against the specific AP you picked
-// (works for hidden networks too — they're targeted by BSSID).
+// (works for hidden networks too - they're targeted by BSSID).
 bool WifiModule::loopTarget(Context& ctx) {
     if (aps_.empty() || targetIdx_ >= (int)aps_.size()) { view_ = View::Scan; return true; }
     const Ap& a = aps_[targetIdx_];
@@ -315,7 +315,7 @@ bool WifiModule::startPortal(Context& ctx) {
         if (f) f.close();
     }
     if (g_portalTemplate.length() == 0) {
-        // Neutral default — a generic notice, not an impersonation of any brand.
+        // Neutral default - a generic notice, not an impersonation of any brand.
         g_portalTemplate =
             "<html><head><meta name=viewport content='width=device-width'></head>"
             "<body><h3>Network sign-in</h3>"
@@ -376,7 +376,7 @@ bool WifiModule::loopPortal(Context& ctx) {
 // every burst logged. This is the authorized reauth-capture aid, not a flood:
 // there is no "all APs" mode, and the per-press count is hard-capped.
 // (RF/WiFi jammers and indiscriminate "deauth everything" are intentionally
-// absent — they only work by disrupting bystanders.)
+// absent - they only work by disrupting bystanders.)
 void WifiModule::sendDeauthBurst(Context& ctx, const Ap& ap) {
     uint32_t burst = ctx.config->getInt("wifi.deauth_burst", 32);
     if (burst > 128) burst = 128;               // hard cap
@@ -520,7 +520,7 @@ bool WifiModule::loopExport(Context& ctx) {
 // --- Probe-request SSID harvest --------------------------------------------
 // Phones periodically broadcast directed probe requests naming networks they
 // remember. Collecting those SSIDs reveals the networks a nearby device has
-// joined before — useful recon (and a reminder to turn off auto-join). Passive.
+// joined before - useful recon (and a reminder to turn off auto-join). Passive.
 struct ProbeSsid { char ssid[33]; uint16_t count; };
 static ProbeSsid g_probes[128];
 static volatile int g_probeN = 0;

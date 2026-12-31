@@ -1,4 +1,4 @@
-// board.h — hardware pin map for the Cardputer ADV + LoRa-1262 cap.
+// board.h - hardware pin map for the Cardputer ADV + LoRa-1262 cap.
 //
 // Verified against the LoRa-1262 cap silkscreen:
 //   SX1262  NSS=G5 RST=G3 IRQ/DIO1=G4 BUSY=G6  SCK=G40 MOSI=G14 MISO=G39
@@ -31,7 +31,7 @@
 
 // ---------------------------------------------------------------------------
 // ATGM336H GPS (UART). If you get satellites but never a fix, try swapping
-// RX/TX — the cap silk labels them from the module's point of view.
+// RX/TX - the cap silk labels them from the module's point of view.
 // ---------------------------------------------------------------------------
 #define GPS_UART_NUM   1
 // Swapped per hardware test (rx=0 with 13/15): the cap's "G13 RX / G15 TX" are

@@ -1,7 +1,7 @@
-// Vendor.h — best-effort device identification. Turns a MAC OUI (first 3 bytes)
+// Vendor.h - best-effort device identification. Turns a MAC OUI (first 3 bytes)
 // or a BLE manufacturer company-ID into a human vendor name, so the recon tools
 // say "Apple / Samsung / Espressif / Ring" instead of raw hex. A curated subset
-// of common consumer vendors — enough to make a list readable, not exhaustive.
+// of common consumer vendors - enough to make a list readable, not exhaustive.
 #pragma once
 #include <Arduino.h>
 

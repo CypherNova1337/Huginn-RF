@@ -134,7 +134,7 @@ bool MessengerModule::loop(Context& ctx) {
             out[clen] = 0;
             pushLog(String("< ") + (char*)out);
         } else {
-            pushLog("< [bad tag — wrong key?]");
+            pushLog("< [bad tag - wrong key?]");
         }
     }
 

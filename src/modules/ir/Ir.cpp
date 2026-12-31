@@ -90,7 +90,7 @@ static void parseHexBytes(const String& s, uint8_t* out, int n) {
 }
 
 // Reads both Flipper formats: "type: raw" (data: timings) and "type: parsed"
-// (protocol/address/command) — so real Flipper IRDB libraries work directly.
+// (protocol/address/command) - so real Flipper IRDB libraries work directly.
 void IrModule::loadFile(Context& ctx, const char* path) {
     codes_.clear(); sel_ = 0; blasting_ = false;
     if (!ctx.sd || !ctx.sd->exists(path)) return;

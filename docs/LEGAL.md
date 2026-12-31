@@ -19,8 +19,8 @@ and penetration testing. Read this before you transmit.
    replaying other people's traffic generally is not.
 4. **No denial of service against infrastructure you don't own.** This is why
    the LoRaWAN join fuzzer is locked to a network server you declare as your
-   own test instance, and why it is rate-limited — it's a backend-robustness
-   test harness, not a flooding tool.
+   own test instance, and why it is rate-limited: it's a backend-robustness
+   test use, not a flooding tool.
 
 ## What the firmware does to keep you honest
 

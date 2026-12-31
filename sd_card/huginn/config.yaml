@@ -1,4 +1,4 @@
-# Huginn-RF configuration — edit on a laptop, drop on the SD card root at /huginn/
+# Huginn-RF configuration: edit on a laptop, drop on the SD card root at /huginn/
 # YAML-lite: 2-space indent, key: value, "- item" lists, # comments. No flow syntax.
 
 core:

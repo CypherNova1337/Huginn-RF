@@ -1,7 +1,7 @@
-// Wardrive.h — GPS-stamped wardriving across the radios this device has:
+// Wardrive.h - GPS-stamped wardriving across the radios this device has:
 // WiFi APs, BLE devices, and (optionally) raw LoRa packets. Every sighting is
 // de-duplicated and written to a WiGLE-ingestible CSV on the SD card. Entirely
-// passive — it never transmits. Drive/walk around and it maps what's out there.
+// passive - it never transmits. Drive/walk around and it maps what's out there.
 #pragma once
 #include "../../core/Module.h"
 #include <FS.h>

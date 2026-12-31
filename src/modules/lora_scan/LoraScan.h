@@ -1,11 +1,11 @@
-// LoraScan.h — give the LoRa radio a real job.
+// LoraScan.h - give the LoRa radio a real job.
 //
 //   Activity scan   cycle through common LoRa presets (incl. Meshtastic),
 //                   listen briefly on each, and report where there's traffic
-//                   and how strong — "is there LoRa here, and what kind?"
+//                   and how strong - "is there LoRa here, and what kind?"
 //   Meshtastic mon  retune to Meshtastic's radio params (SF11/BW250, sync
 //                   0x2B) and listen: count packets and list the unique sender
-//                   node IDs seen nearby — passive recon of who's meshing.
+//                   node IDs seen nearby - passive recon of who's meshing.
 //
 // Receive-only. Meshtastic payloads are encrypted; this reads the clear packet
 // header (sender/dest node IDs), not message contents.

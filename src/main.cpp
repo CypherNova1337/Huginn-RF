@@ -1,4 +1,4 @@
-// Huginn-RF — entry point.
+// Huginn-RF - entry point.
 //
 // Boot sequence: bring up the device + services, mount SD, load YAML config,
 // init the LoRa radio and GPS, then hand control to the menu which walks the
@@ -78,7 +78,7 @@ void setup() {
 
     s_logger.info("Boot: SD=%d LoRa=%d region=%s", sdOk, loraOk,
                   s_config.getString("radio.region", "US915").c_str());
-    if (!loraOk) s_logger.warn("SX1262 not found — check cap wiring in board.h");
+    if (!loraOk) s_logger.warn("SX1262 not found - check cap wiring in board.h");
 
     splash(loraOk ? "LoRa OK" : "LoRa NOT found",
            "press any key...");

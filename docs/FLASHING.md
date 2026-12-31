@@ -20,7 +20,7 @@ python3 -m pip install --upgrade platformio
 pio --version
 ```
 
-If `pio` isn't on your PATH, it lives at `~/.platformio/penv/bin/pio` — add that
+If `pio` isn't on your PATH, it lives at `~/.platformio/penv/bin/pio`, add that
 to PATH, or use `python3 -m platformio` wherever `pio` appears below.
 
 ## 2. Get the firmware
@@ -33,7 +33,7 @@ cd Huginn-RF
 
 ## 3. Connect the device and find its port
 
-- **macOS:** `ls /dev/cu.usbmodem*`
+- macOS: `ls /dev/cu.usbmodem*`
 - **Linux:** `ls /dev/ttyACM*`  (permission denied later? `sudo usermod -aG dialout $USER`, then log out/in)
 - **Windows:** Device Manager -> Ports (COM & LPT) -> note the new `COMx`
 
@@ -99,6 +99,6 @@ Flash `cardputer_adv` again to return to the normal firmware.
 
 1. **Verify the pin maps in `src/hal/board.h`** against your LoRa-1262 cap
    revision. CI proves the firmware *compiles*, not that the SX1262/GPS pins
-   match your board — wrong pins show up as "radio not found."
+   match your board - wrong pins show up as "radio not found."
 2. If the screen or keyboard misbehaves on the ADV, the panel/keyboard
    overrides also live in `board.h`.

@@ -1,4 +1,4 @@
-// ModuleRegistry.h — modules self-register here at startup so the menu can
+// ModuleRegistry.h - modules self-register here at startup so the menu can
 // enumerate them by category without the core knowing their types.
 #pragma once
 #include "Module.h"

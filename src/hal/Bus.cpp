@@ -1,7 +1,7 @@
 #include "Bus.h"
 #include "board.h"
 
-// Constructed at static-init (safe — no bus access), begun later in setup().
+// Constructed at static-init (safe - no bus access), begun later in setup().
 static SPIClass s_spi(HSPI);
 static bool     s_begun = false;
 

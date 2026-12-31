@@ -1,4 +1,4 @@
-// IrTx.h — IR transmit helper: a LEDC-carrier raw sender plus encoders for the
+// IrTx.h - IR transmit helper: a LEDC-carrier raw sender plus encoders for the
 // common consumer protocols, so you can "type a code" instead of only replaying
 // captured raw timings. Shared by the IR module and the script engine.
 #pragma once

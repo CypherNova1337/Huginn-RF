@@ -1,4 +1,4 @@
-// Recon.h — live situational awareness for physical assessments.
+// Recon.h - live situational awareness for physical assessments.
 //
 //   Who's around   passively listens to 2.4 GHz WiFi activity (every device
 //                   that transmits, including phones sending probe requests)
@@ -7,7 +7,7 @@
 //   Track device    lock onto one device (MAC) and watch a large RSSI meter so
 //                   you can physically walk toward it ("getting warmer").
 //
-// Passive — never transmits. Honest limit: phones randomize their WiFi/BLE MAC,
+// Passive - never transmits. Honest limit: phones randomize their WiFi/BLE MAC,
 // so this finds a *device in the moment*, not a named person over time. For
 // authorized physical-security assessments only.
 #pragma once

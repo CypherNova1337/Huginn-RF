@@ -1,4 +1,4 @@
-// BadUsb.h — USB HID keystroke injection ("BadUSB"). Runs DuckyScript payloads
+// BadUsb.h - USB HID keystroke injection ("BadUSB"). Runs DuckyScript payloads
 // stored on the SD card over the ESP32-S3's native USB as an emulated keyboard.
 //
 // Standard pentest-firmware feature: plug the device into a machine you are
